@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script>
+      try {
+        if (sessionStorage.getItem("rk-site-slide-navigation") === "true") {
+          sessionStorage.removeItem("rk-site-slide-navigation");
+          if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            document.documentElement.classList.add("page-entering");
+          }
+        }
+      } catch {
+        // Navigation still works if session storage is unavailable.
+      }
+    </script>
+    <script src="site.js" defer></script>
+    <title>About | Richard Kiselev</title>
+  </head>
+  <body class="class3">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="engineering.html">Engineering</a>
+      <a href="speculator.html">Speculator</a>
+    </nav>
+    <main class="page-layout">
+      <aside class="left-panel">
+        <h1 class="class1">About</h1>
+        <p class="subtitle class2">Richard Nikolai Kiselev</p>
+      </aside>
+      <section class="right-panel" aria-label="About Me">
+        <p class="class1">
+          Hello, peeps! My name is Richard and I'm a sophomore at Stuyvesant
+          High School in New York City. If you go to Stuy, you've probably seen
+          me in the hallways. I'm the one wearing a suit. My primary interest is
+          nuclear thermal propulsion, the intersection of nuclear and aerospace
+          engineering.
+        </p>
+        <br />
+        <p class="class1">
+          I'm 15 and am Belarusian-Russian. If you need anything, the best ways
+          to contact me are (in order):
+        </p>
+        <ol class="class1">
+          <li>Stuy Email: rkiselev90@stuy.edu</li>
+          <li>Personal: richardnikolaikiselev@gmail.com</li>
+          <li>Pigeon Post: (just give him my name, he'll know where to go)</li>
+        </ol>
+        <ul class="class4">
+          <li>Lead Engineer, Stuyvesant Engineering Group</li>
+          <li>Founder, Stuyvesant Speculator</li>
+          <li>Life Scout, Eagle Scout Project in progress</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

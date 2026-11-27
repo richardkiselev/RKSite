@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script>
+      try {
+        if (sessionStorage.getItem("rk-site-slide-navigation") === "true") {
+          sessionStorage.removeItem("rk-site-slide-navigation");
+          if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            document.documentElement.classList.add("page-entering");
+          }
+        }
+      } catch {}
+    </script>
+    <script src="site.js" defer></script>
+    <title>Engineering | Richard Kiselev</title>
+  </head>
+  <body class="class3">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="engineering.html">Engineering</a>
+      <a href="speculator.html">Speculator</a>
+    </nav>
+    <main class="page-layout">
+      <aside class="left-panel">
+        <h1 class="class1">Engineering</h1>
+        <p class="subtitle class2">@ Stuyvesant Engineering Group</p>
+      </aside>
+      <section class="right-panel" aria-label="Engineering information">
+        <p class="class1">
+          I'm interested in both aerospace and nuclear engineering. These two
+          fields intersect in nuclear thermal propulsion, which uses the heat
+          released by a nuclear reactor to heat a working fluid (liquid
+          H<sub>2</sub>, most of the time). This fluid then expands through a
+          rocket nozzle to create thrust.
+        </p>
+        <br />
+        <p class="class1">
+          NTP can achieve significantly higher specific impulse than traditional
+          chemical rockets, which makes it valuable for future interplanetary
+          (and intergalatic!!!) exploration, where propellant efficiency becomes
+          particularly important.
+        </p>
+        <br />
+        <p class="class1">
+          At the moment, I unfortunately can't fiddle around with any nuclear
+          reactors. But I can direct the Stuyvesant Engineering Group, which has
+          ~40 registered members. I am also the sole author of Aerospace
+          Analyst, an independent publication dedicated to argumentative
+          analysis of aerospace engineering, research, and policy.
+        </p>
+        <ul class="class4"></ul>
+      </section>
+    </main>
+  </body>
+</html>

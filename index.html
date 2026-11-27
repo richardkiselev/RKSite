@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script>
+      try {
+        if (sessionStorage.getItem("rk-site-slide-navigation") === "true") {
+          sessionStorage.removeItem("rk-site-slide-navigation");
+          if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            document.documentElement.classList.add("page-entering");
+          }
+        }
+      } catch {}
+    </script>
+    <script src="site.js" defer></script>
+    <title>Richard Kiselev</title>
+  </head>
+  <body class="class3">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="engineering.html">Engineering</a>
+      <a href="speculator.html">Speculator</a>
+    </nav>
+    <main class="home-content">
+      <h1 class="class1">Richard Nikolai</h1>
+      <div class="intro">
+        <h1 class="class1">Kiselev</h1>
+        <h2 class="class2">'29 @ Stuyvesant HS</h2>
+      </div>
+      <hr />
+      <h3 class="class4">Lead Engineer of Stuyvesant Engineering Group</h3>
+      <h3 class="class4">Founder of the Stuyvesant Speculator</h3>
+    </main>
+  </body>
+</html>

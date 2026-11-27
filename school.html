@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script>
+      try {
+        if (sessionStorage.getItem("rk-site-slide-navigation") === "true") {
+          sessionStorage.removeItem("rk-site-slide-navigation");
+          if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            document.documentElement.classList.add("page-entering");
+          }
+        }
+      } catch {}
+    </script>
+    <script src="site.js" defer></script>
+    <title>School | Richard Kiselev</title>
+  </head>
+  <body class="class3">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="school.html">School</a>
+      <a href="engineering.html">Engineering</a>
+      <a href="speculator.html">Speculator</a>
+    </nav>
+    <main class="page-layout">
+      <aside class="left-panel">
+        <h1 class="class1">School</h1>
+        <p class="subtitle class2">'29 @ Stuyvesant HS</p>
+      </aside>
+      <section class="right-panel" aria-label="School information">
+        <p class="class1">
+          I go to Stuyvesant High School. Pretty neat, I guess.
+        </p>
+        <ul class="class4">
+          <li>Stuyvesant High School</li>
+          <li>Class of ’29</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

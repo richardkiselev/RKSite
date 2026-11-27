@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script>
+      try {
+        if (sessionStorage.getItem("rk-site-slide-navigation") === "true") {
+          sessionStorage.removeItem("rk-site-slide-navigation");
+          if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            document.documentElement.classList.add("page-entering");
+          }
+        }
+      } catch {}
+    </script>
+    <script src="site.js" defer></script>
+    <title>Speculator | Richard Kiselev</title>
+  </head>
+  <body class="class3">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="school.html">School</a>
+      <a href="engineering.html">Engineering</a>
+      <a href="speculator.html">Speculator</a>
+    </nav>
+    <main class="page-layout">
+      <aside class="left-panel">
+        <h1 class="class1">Speculator</h1>
+        <p class="subtitle class2">Founder</p>
+      </aside>
+      <section class="right-panel" aria-label="Speculator information">
+        <p class="class1">
+          The Speculator is my satire newspaper. The name itself is a parody off
+          the Stuyvesant Spectator, a newspaper so magnificent and wondrous that
+          it has
+          <a
+            href="https://en.wikipedia.org/wiki/The_Spectator_(Stuyvesant_High_School)"
+            >it's own Wikipedia page.</a
+          >
+          We're not registered with the Student Union, which makes us totes
+          radical.
+        </p>
+        <br />
+        <p>
+          We're a little bit understaffed, so if you'd like to write some great
+          satire (political, cultural, educational, ethereal), join us!
+        </p>
+        <ul class="class4">
+          <li>Role: Founder</li>
+          <li>Publication: Stuyvesant Speculator</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
